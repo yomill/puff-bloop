@@ -1,0 +1,8 @@
+{
+  "signIn": { "email": true },
+  "collections": {
+    "scores": { "create": "signed-in", "read": ["anyone"], "fields": { "name": "string", "score": "number", "extra": "string" } },
+    "profiles": { "create": "signed-in", "read": ["writer"], "fields": { "name": "string", "lastBoard": "string", "updatedAt": "string" }, "unique": [] },
+    "runs": { "create": "signed-in", "read": ["writer"], "delete": ["writer"], "fields": { "score": "number", "ending": "string", "playedAt": "string" } }
+  }
+}

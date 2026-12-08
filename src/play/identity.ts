@@ -1,0 +1,10 @@
+export const GAME_NAME = "Puff bloop";
+export const TAGLINE = "Keep the puff-puff coming and the peppers off your tray.";
+export const PLACE = "Hostel canteen · Night shift";
+export const HOW = ["Drag the tray or hold Left and Right to slide it along the counter.","Catch the snacks. Every four in a row raises your combo, up to ×5. Golden puffs are worth five.","Dodge the peppers: three on the tray closes the canteen. Seven on the tray serves an order."];
+export const SUBJECT = "Puff balls";
+export const SUBJECT_LABEL = "Snack to catch";
+export const GAME_ID: string = "catch-and-dodge";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
